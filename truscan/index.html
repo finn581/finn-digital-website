@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TruScan — Document &amp; Photo Scanner for iPhone and iPad</title>
-    <meta name="description" content="TruScan is a document scanner for iPhone and iPad. Scan to searchable, named PDFs, make passport and ID photos to 30 official specifications, and keep your scans private with a Face ID lock and optional library encryption.">
+    <title>TruScan — Document &amp; Photo Scanner for iPhone, iPad and Android</title>
+    <meta name="description" content="TruScan is a document scanner for iPhone, iPad and Android. Scan to searchable, named PDFs, make passport and ID photos to 30 official specifications, and keep your scans private with an app lock and optional library encryption.">
     <meta name="apple-itunes-app" content="app-id=6817007622">
 
     <link rel="canonical" href="https://finndigital.net/truscan/">
@@ -13,7 +13,7 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="TruScan — Document &amp; Photo Scanner">
-    <meta property="og:description" content="Scan to searchable, named PDFs on iPhone and iPad, and make passport and ID photos to 30 official specifications. Scanning and text recognition run on your device.">
+    <meta property="og:description" content="Scan to searchable, named PDFs on iPhone, iPad and Android, and make passport and ID photos to 30 official specifications. Scanning and text recognition run on your device.">
     <meta property="og:image" content="https://finndigital.net/og-image.png?v=2">
     <meta property="og:url" content="https://finndigital.net/truscan/">
     <meta property="og:type" content="website">
@@ -22,7 +22,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="TruScan — Document &amp; Photo Scanner">
-    <meta name="twitter:description" content="Searchable, named PDFs and passport and ID photos, on iPhone and iPad. Private by design.">
+    <meta name="twitter:description" content="Searchable, named PDFs and passport and ID photos, on iPhone, iPad and Android. Private by design.">
     <meta name="twitter:image" content="https://finndigital.net/og-image.png?v=2">
 
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
@@ -35,11 +35,11 @@
       "@type": "MobileApplication",
       "name": "TruScan",
       "alternateName": "TruScan: Doc & Photo Scanner",
-      "operatingSystem": "iOS 26 or later",
+      "operatingSystem": "iOS 26 or later, Android 11 or later",
       "applicationCategory": "BusinessApplication",
-      "description": "Document scanner for iPhone and iPad: searchable, named PDFs, passport and ID photos to 30 official specifications, a Face ID lock and optional library encryption.",
+      "description": "Document scanner for iPhone, iPad and Android: searchable, named PDFs, passport and ID photos to 30 official specifications, an app lock and optional library encryption.",
       "url": "https://finndigital.net/truscan/",
-      "downloadUrl": "https://apps.apple.com/app/id6817007622",
+      "downloadUrl": ["https://apps.apple.com/app/id6817007622", "https://play.google.com/store/apps/details?id=com.finndigital.truscan"],
       "image": "https://finndigital.net/assets/icons/truscan.png",
       "publisher": { "@type": "Organization", "name": "Finn Digital LLC", "url": "https://finndigital.net" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -87,9 +87,10 @@
         }
         .studio-wordmark .dot { color: var(--accent); }
         .studio-nav {
-            display: flex; justify-content: center; align-items: center; gap: 24px;
+            display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px;
             padding: 16px 32px 24px; border-bottom: 1px solid var(--border);
         }
+        .studio-nav .nav-pair { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: inherit; }
         .studio-nav a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 500; }
         .studio-nav a:hover { color: var(--text); }
         .container { max-width: 820px; margin: 0 auto; padding: 60px 32px; }
@@ -194,7 +195,7 @@
         /* Phone */
         @media (max-width: 600px) {
             .studio-header { padding: 28px 20px 0; }
-            .studio-nav { padding: 14px 20px 20px; gap: 18px; }
+            .studio-nav { padding: 14px 20px 20px; gap: 8px 18px; }
             .container { padding: 32px 20px; }
             .hero { padding: 24px 0 28px; margin-bottom: 28px; }
             .hero-icon { width: 112px; height: 112px; margin-bottom: 18px; border-radius: 24px; }
@@ -217,7 +218,10 @@
     <nav class="studio-nav">
         <a href="/truscan/support.html">Support</a>
         <a href="/truscan/privacy.html">Privacy</a>
-        <a href="/truscan/terms.html">Terms</a>
+        <span class="nav-pair">
+            <a href="/truscan/terms.html">Terms (iPhone &amp; iPad)</a>
+            <a href="/truscan/terms-android.html">Terms (Android)</a>
+        </span>
     </nav>
 
     <div class="container">
@@ -228,7 +232,7 @@
                 <img class="hero-icon" src="/assets/icons/truscan.png?v=1" alt="TruScan app icon" width="160" height="160">
             </picture>
             <h1>TruScan</h1>
-            <p class="tagline">Turn a photographed page into a searchable, named document you can share in one tap &mdash; on iPhone and iPad. Scanning, text recognition and naming run on your device.</p>
+            <p class="tagline">Turn a photographed page into a searchable, named document you can share in one tap &mdash; on iPhone, iPad and Android. Scanning, text recognition and naming run on your device.</p>
         </section>
 
         <p class="promo-label">Watch the preview</p>
@@ -270,12 +274,12 @@
             <div class="feature">
                 <div class="feature-icon">🔎</div>
                 <div class="feature-title">Find it fast</div>
-                <div class="feature-desc">Spotlight finds scans by title. Ask Siri to scan a document or open your last scan, and add the Scan control to Control Center, the Lock Screen or the Action button.</div>
+                <div class="feature-desc">On iPhone and iPad, Spotlight finds scans by title; ask Siri to scan a document or open your last scan, and add the Scan control to Control Center, the Lock Screen or the Action button. On Android, a Quick Settings tile and app shortcuts open the camera, passport photos or search in one tap.</div>
             </div>
             <div class="feature">
                 <div class="feature-icon">🔒</div>
                 <div class="feature-title">Private by design</div>
-                <div class="feature-desc">No account required. Lock TruScan with Face ID, Touch ID or your passcode. No advertising, no analytics, no tracking.</div>
+                <div class="feature-desc">No account required. Lock TruScan with Face ID, Touch ID or your passcode &mdash; on Android, with your fingerprint, face unlock or screen lock. No advertising and no tracking.</div>
             </div>
         </div>
 
@@ -284,7 +288,8 @@
         <p><strong>The issuing authority decides acceptance.</strong> TruScan measures your photo against the published specification and tells you what it measures; it does not guarantee approval. Always check the current requirements of the authority you are applying to.</p>
 
         <h2>Your scans stay yours</h2>
-        <p>Nothing you scan leaves your device unless you sign in and turn on cloud sync, or you choose to enhance a photo with AI. iOS Data Protection keeps TruScan&rsquo;s closed files unreadable while your device is locked, and the app lock also takes your scans out of search. Synced scans can be encrypted on your device with your own passphrase and recovery code: we cannot read them, or recover them if both are lost. The <a href="/truscan/privacy.html">Privacy Policy</a> has the details.</p>
+        <p>Nothing you scan leaves your device unless you sign in and turn on cloud sync, or you choose to enhance a photo with AI. iOS Data Protection keeps TruScan&rsquo;s closed files unreadable while your device is locked, and the app lock also takes your scans out of search. Synced scans can be encrypted on your device with your own passphrase and recovery code: we cannot read them, or recover them if both are lost.</p>
+        <p><strong>On Android</strong>, your library is stored inside Android&rsquo;s file encryption, and recent apps never show your scans. The iPhone and iPad app links no crash-reporting or analytics SDK at all. TruScan for Android adds no analytics of its own; its on-device text reading uses Google&rsquo;s ML Kit, which sends Google anonymous diagnostics and never your scans. The <a href="/truscan/privacy.html">Privacy Policy</a> has the details.</p>
 
         <h2>TruScan Pro</h2>
         <div class="features">
@@ -297,21 +302,27 @@
                 <div class="feature-desc">Unlimited text recognition and passport photos, 30 AI enhancements a month, ID Card mode (both sides of a card on one page, at true size), and cloud sync for your scans after you sign in.</div>
             </div>
         </div>
-        <p><strong>Monthly</strong> $4.99 a month &middot; <strong>Annual</strong> $29.99 a year, with a 7-day free trial for eligible new subscribers &middot; <strong>Lifetime</strong> $59.99, a one-time purchase that is not a subscription. Prices are in US dollars; the App Store shows your price before you buy.</p>
+        <p><strong>On iPhone and iPad:</strong> <strong>Monthly</strong> $4.99 a month &middot; <strong>Annual</strong> $29.99 a year, with a 7-day free trial for eligible new subscribers &middot; <strong>Lifetime</strong> $59.99, a one-time purchase that is not a subscription. Prices are in US dollars; the App Store shows your price before you buy.</p>
         <p>Payment is charged to your Apple Account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel them in Settings. Nothing you have already scanned is taken away when an allowance runs out or a subscription ends. See the <a href="/truscan/terms.html">Terms of Use</a>.</p>
+        <p><strong>On Android:</strong> TruScan Pro is one one-time purchase in Google Play. You pay once; it is not a subscription, nothing renews and there is no free trial. The price in your currency is shown in Google Play and in the app before you buy. See the <a href="/truscan/terms-android.html">Terms of Use for Android</a>.</p>
+        <p>TruScan Pro is bought separately on each store. A subscription or lifetime purchase made in the App Store unlocks TruScan on iPhone and iPad, and the one-time purchase made in Google Play unlocks it on Android; neither carries over to the other, but your synced scans are in your account either way.</p>
 
         <h2>Get TruScan</h2>
-        <p>Free on the App Store for iPhone and iPad, iOS 26 or later.</p>
+        <p>Free on the App Store for iPhone and iPad, iOS 26 or later, and on Google Play for Android phones and tablets, Android 11 or later.</p>
         <div class="store-badges">
             <a href="https://apps.apple.com/app/id6817007622" aria-label="Download TruScan on the App Store">
                 <img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" loading="lazy" decoding="async">
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.finndigital.truscan&amp;referrer=utm_source%3Dfinndigital%26utm_medium%3Dsite%26utm_campaign%3Dtruscan-subpage" aria-label="Get TruScan on Google Play">
+                <img src="/assets/google-play-badge.svg?v=2" alt="Get it on Google Play" width="162" height="48" loading="lazy" decoding="async">
             </a>
         </div>
 
         <div class="links">
             <a href="/truscan/support.html">Support</a>
             <a href="/truscan/privacy.html">Privacy Policy</a>
-            <a href="/truscan/terms.html">Terms of Use</a>
+            <a href="/truscan/terms.html">Terms of Use (iPhone &amp; iPad)</a>
+            <a href="/truscan/terms-android.html">Terms of Use (Android)</a>
             <a href="/">Finn Digital</a>
         </div>
 
@@ -319,7 +330,7 @@
 
     <footer>
         © 2026 Finn Digital LLC · <a href="/">finndigital.net</a> · <a href="mailto:contact@finndigital.net">Contact</a>
-        <div style="margin-top: 8px; font-size: 10px; opacity: 0.6;">App Store is a trademark of Apple Inc.</div>
+        <div style="margin-top: 8px; font-size: 10px; opacity: 0.6;">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a trademark of Apple Inc.</div>
     </footer>
 
 </body>
